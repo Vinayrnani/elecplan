@@ -99,10 +99,6 @@ Validated with electrical skills and IEC 60898 trip curves for the ACTUAL loads 
 - Commit and push to GitHub by default after every change.
 - draw.io must open correctly in app.diagrams.net via GitHub.
 
-## Recent changes (Box 4 MCB layout: horizontal)
-- Rearranged Box 4 (Container Sub-DB) MCBs from vertical/column stacking to horizontal rows to avoid MCBs placed directly below incomers in the same x column.
-- Row 1 (y=1550): Incomer R/Y/B, Room 1–4, Stage L, Stage R (now at right end). Row 2 (y=1680): Inverter, Lights SW, Geyser R1&2, Geyser R3&4 arranged left-to-right.
-
 ## Recent changes (wire numbering)
 - Removed all 178 old edge labels and re-added 164 labels (82 source + 82 target) with perpendicular offset (-12px) to avoid overlapping arrow heads.
 - Labels positioned at x=0 (source exit) and x=1 (target entry) with y=-12 perpendicular offset.
